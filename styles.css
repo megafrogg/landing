@@ -281,6 +281,7 @@ body {
   font-family: var(--font-mono);
   font-size: 13px;
   line-height: 1.42;
+  text-align: left;
   color: var(--term-fg);
   cursor: text;
   user-select: text;
@@ -331,8 +332,13 @@ body {
 
 .terminal-prompt-line {
   min-height: 1.42em;
-  white-space: pre-wrap;
   word-break: break-word;
+}
+
+.term-prompt,
+.term-input-before,
+.term-input-after {
+  white-space: pre-wrap;
 }
 
 .terminal-prompt-line.is-hidden {
